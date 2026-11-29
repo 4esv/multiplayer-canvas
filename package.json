@@ -70,7 +70,7 @@
     "verify:gates": "node scripts/verify/local-gates.mjs"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.10",
+    "@fastify/static": "^11.0.0",
     "@fastify/view": "^12.0.1",
     "@fastify/websocket": "^11.3.7",
     "@simplewebauthn/server": "^14.1.0",
