@@ -72,21 +72,21 @@
   "dependencies": {
     "@fastify/static": "^10.1.10",
     "@fastify/view": "^12.0.1",
-    "@fastify/websocket": "^11.3.7",
-    "@simplewebauthn/server": "^14.1.0",
-    "fastify": "^5.12.8",
+    "@fastify/websocket": "^11.3.8",
+    "@simplewebauthn/server": "^14.2.1",
+    "fastify": "^5.12.10",
     "gray-matter": "^4.0.3",
-    "highlight.js": "^11.12.0",
-    "markdown-it": "^15.0.2",
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.1.0",
     "markdown-it-anchor": "^10.1.0",
     "nunjucks": "^3.2.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@google/design.md": "^0.4.0",
+    "@google/design.md": "^0.5.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.14.0",
-    "prettier": "^3.10.1"
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3"
   },
   "engines": {
     "node": ">=24.0.0"
